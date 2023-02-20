@@ -6,6 +6,10 @@ Contains:
 
 Main concept:
 
+New mechanics:
+
+Play strategies:
+
 Description / Details:
 
 ---
