@@ -21,4 +21,6 @@ Includes:
  - 2 people silhouettes
  - A curse Background
 
+The Coder Cards Spreadsheet:
+https://docs.google.com/spreadsheets/d/13BgpNyMC7KM6pv4AoaAzknS-fSLsgyGcvW3fp4O-6fs/edit?usp=sharing 
 ---
