@@ -1,4 +1,4 @@
-# Testing Configurations (Jayce / Dad)
+# Testing Configurations
 
 To switch between testing configurations:
  - Update the steam path
@@ -6,7 +6,7 @@ To switch between testing configurations:
    - Uncomment the correct _<Steam.path>_ definition (and comment out the other one)
  - Update the card set to test
    - Open _characters/TheCoder_
-   - Search for the line: `int testingSet = 2; // Testing Configuration, 1: Jayce; 2: Dad`
+   - Search for the line: `int testingSet = 2; // Testing Configuration
    - Change the index for which set of cards you want to test
 
 ---
